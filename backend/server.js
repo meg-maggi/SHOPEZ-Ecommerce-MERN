@@ -8,7 +8,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Test API
+// Test Route
 app.get("/", (req, res) => {
     res.send("SHOPEZ Backend Server Running");
 });
@@ -16,7 +16,7 @@ app.get("/", (req, res) => {
 // Port
 const PORT = process.env.PORT || 5000;
 
-// Start Server
+// Server Start
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
